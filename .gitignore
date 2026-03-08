@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Build files
+frontend/build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+
+# Test and check scripts
+test-*.js
+check-*.js
+clean-test-db.js
+backend/test-*.js
+backend/check-*.js
+
+# Password and user creation scripts
+create-*.js
+update-*-password.js
+backend/add-rid-to-armorclock.js
+backend/cleanup-*.js
+
+# Archives and backups
+*.rar
+backups/
+
+# Uploads (may contain sensitive data)
+backend/uploads/*
+!backend/uploads/.gitkeep
